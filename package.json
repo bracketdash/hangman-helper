@@ -1,0 +1,12 @@
+{
+  "name": "hangman-helper",
+  "private": true,
+  "description": "Type a hangman board to see the best letter to guess next, and the chance of every other letter.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "playset": "^1.1.0",
+    "playset-words": "^1.1.0"
+  }
+}
