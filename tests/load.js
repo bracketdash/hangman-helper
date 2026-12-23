@@ -1,5 +1,5 @@
 /* Load the word lists the way the page does, for tests and simulations. */
-const Words = require("playset-words");
+const Words = require("anna-gram");
 require("../all.js"); // the all list ships in this folder
 const H = require("../solver.js");
 

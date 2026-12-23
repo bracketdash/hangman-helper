@@ -24,8 +24,8 @@
     rare: 13,        // in the big word list, but not among the most used
     unknown: 22,     // room for a word that isn't in any list (a name, say)
   };
-  // Word costs, letter frequencies and contractions come from Playset's words plugin.
-  const Words = (root.Playset && root.Playset.words) || require("playset-words");
+  // Word costs, letter frequencies and contractions come from AnnaGram.
+  const Words = (root.Playset && root.Playset.words) || require("anna-gram");
   // How often each letter turns up in English, in percent: the guess for unknown words.
   const LETTER_FREQ = Words.LETTER_FREQ;
   const SURE = 0.999; // a letter this likely is as good as certain

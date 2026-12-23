@@ -11,7 +11,7 @@ Suggests the best letter to guess next in a game of hangman, and the chance of e
 
 ## Words
 
-Words come from two lists: `all`, every word allowed (about 349,000, packed into `all.js` in this folder), and `common`, the 46,000 most used words, most used first, from Playset's words plugin, with word frequencies from [hermitdave/FrequencyWords](https://github.com/hermitdave/FrequencyWords) (CC BY-SA 4.0), plus contractions such as DON'T.
+Words come from two lists: `all`, every word allowed (about 349,000, packed into `all.js` in this folder), and `common`, the 46,000 most used words, most used first, from AnnaGram, with word frequencies from [hermitdave/FrequencyWords](https://github.com/hermitdave/FrequencyWords) (CC BY-SA 4.0), plus contractions such as DON'T.
 
 ## How it works
 
@@ -19,6 +19,6 @@ Under hangman's rules a guessed letter shows up everywhere it belongs, so a blan
 
 ## Built with
 
-[Playset](https://bracketdash.github.io/playset/) draws the page: its stylesheet, the help window and the light / dark / system switch. Its utils plugin saves the board and picks a random puzzle, and its words plugin brings the `common` list, the contractions and the word weights. All of it loads from jsDelivr, so the folder is just the page, `app.js` (the page's code), `solver.js` (the odds and the look-ahead), `puzzles.js` (the random puzzles), `all.js` (the `all` list, packed by the words plugin) and `styles.css`. Open `index.html` straight from disk, or see it live.
+[Playset](https://bracketdash.github.io/playset/) draws the page: its stylesheet, the help window and the light / dark / system switch. Its utils plugin saves the board and picks a random puzzle, and [AnnaGram](https://bracketdash.github.io/anna-gram/), a word library that plugs into Playset, brings the `common` list, the contractions and the word weights. All of it loads from jsDelivr, so the folder is just the page, `app.js` (the page's code), `solver.js` (the odds and the look-ahead), `puzzles.js` (the random puzzles), `all.js` (the `all` list, packed by AnnaGram) and `styles.css`. Open `index.html` straight from disk, or see it live.
 
 Tests: `npm install`, then `npm test`. `tests/solver.test.js` checks reading the board, the word weights, which words fit, the odds, the look-ahead on a classic trap (eight words that differ in one letter), simulated games, and the random puzzles in `puzzles.js`.
