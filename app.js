@@ -24,8 +24,8 @@ document.getElementById("clear").addEventListener("click", startOver);
 setTimeout(() => {
   dict = H.buildDictionary({
     // In the trie's own order, not A to Z: words that are just as likely are listed in this order.
-    all: Playset.words.trieWords(Playset.words.packed("all")),
-    ranked: Playset.words.list("common"),
+    all: AnnaGram.trieWords(AnnaGram.packed("all")),
+    ranked: AnnaGram.list("common"),
     contractions: H.CONTRACTIONS,
   });
   checkBoard();

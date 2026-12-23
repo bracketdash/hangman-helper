@@ -25,7 +25,7 @@
     unknown: 22,     // room for a word that isn't in any list (a name, say)
   };
   // Word costs, letter frequencies and contractions come from AnnaGram.
-  const Words = (root.Playset && root.Playset.words) || require("anna-gram");
+  const Words = root.AnnaGram || require("anna-gram");
   // How often each letter turns up in English, in percent: the guess for unknown words.
   const LETTER_FREQ = Words.LETTER_FREQ;
   const SURE = 0.999; // a letter this likely is as good as certain
