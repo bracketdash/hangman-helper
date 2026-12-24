@@ -3,7 +3,8 @@
   "private": true,
   "description": "Type a hangman board to see the best letter to guess next, and the chance of every other letter.",
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "stamp": "node tools/stamp.js"
   },
   "devDependencies": {
     "playset": "^1.1.2",
