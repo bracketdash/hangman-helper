@@ -2,7 +2,7 @@
 
 Suggests the best letter to guess next in a game of hangman, and the chance of every other letter.
 
-1. Go here: https://bracketdash.github.io/hangman-helper/
+1. Go here: https://bracketdash.github.io/hangman/
 2. Type the board as it looks: the letters showing, `?` (or `_`) for each blank, and spaces between words, such as `??E?E ??E?E`. Or tap **random puzzle** for a saying part way through a game.
 3. Tap each letter you've guessed that missed, to cross it off. Letters on the board are taken care of for you.
 4. The best guess is highlighted, and each letter still open shows its chance of being somewhere on the board.

@@ -1,5 +1,5 @@
 {
-  "name": "hangman-helper",
+  "name": "hangman",
   "private": true,
   "description": "Type a hangman board to see the best letter to guess next, and the chance of every other letter.",
   "scripts": {
